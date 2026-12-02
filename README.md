@@ -1,3 +1,5 @@
+[![License](https://img.shields.io/badge/License-All%20rights%20reserved-64748b)](LICENSE)
+
 <img src="assets/portfolio-hero.svg" alt="Vitesh Pallapothu — Applied AI, full-stack development and automation" width="100%">
 
 [**Selected work**](#selected-work) · [**Technical toolkit**](#technical-toolkit) · [**All repositories**](https://github.com/vitesh9876?tab=repositories)
@@ -38,3 +40,7 @@ I enjoy taking ideas from concept to working applications, with an emphasis on u
 ---
 
 **Explore the code.** [Browse my public repositories →](https://github.com/vitesh9876?tab=repositories)
+
+## Licensing
+
+Original project materials are [all rights reserved](LICENSE). Third-party components retain their own licenses.
