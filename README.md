@@ -1,36 +1,40 @@
-<div align="center">
+<img src="assets/portfolio-hero.svg" alt="Vitesh Pallapothu — Applied AI, full-stack development and automation" width="100%">
 
-<img src="https://raw.githubusercontent.com/vitesh9876/vitesh9876/main/assets/v2-hero.svg" width="100%" alt="Vitesh — AI Software Automation"/>
+[**Selected work**](#selected-work) · [**Technical toolkit**](#technical-toolkit) · [**All repositories**](https://github.com/vitesh9876?tab=repositories)
 
-<br/>
+## About
 
-<img src="https://raw.githubusercontent.com/vitesh9876/vitesh9876/main/assets/v2-about.svg" width="100%" alt="About Vitesh"/>
+I build software at the intersection of applied AI, product engineering and automation. My projects explore how intelligent systems can simplify everyday workflows, from document analysis and model evaluation to retail billing and creative tools.
 
-<br/>
+I enjoy taking ideas from concept to working applications, with an emphasis on usable interfaces, clear architecture and practical problem-solving.
 
-<img src="https://raw.githubusercontent.com/vitesh9876/vitesh9876/main/assets/v2-focus.svg" width="100%" alt="Technology focus"/>
+## Selected work
 
-<br/>
+| Project | What it does | Explore |
+| :--- | :--- | :--- |
+| **Writify AI** | Digital text-to-handwriting studio with custom penmanship, paper layouts and document exports. | [Source](https://github.com/vitesh9876/writifyAi) · [Studio](https://writify-ai.vercel.app/) |
+| **VoiceBill AI** | Voice-first Android retail billing with on-device OCR and UPI payment QR codes. | [Source](https://github.com/vitesh9876/VoiceBill-AI) |
+| **DataMorph AI** | Document ingestion, data cleaning, AI-assisted analysis and report generation. | [Source](https://github.com/vitesh9876/DataMorph-AI) |
+| **AI CrashTest** | LLM stress testing, failure diagnostics and automated evaluation workflows. | [Source](https://github.com/vitesh9876/ai-crashtest) |
+| **Intelligent Support Queue** | Real-time ticket routing with dynamic priorities and agent specialization. | [Source](https://github.com/vitesh9876/Intelligent-Support-Queue-System) |
+| **RetroNet 1999** | Interactive retro computing experience with window management and persistent state. | [Source](https://github.com/vitesh9876/RetroNet-1999) |
 
-<img src="https://raw.githubusercontent.com/vitesh9876/vitesh9876/main/assets/v2-projects-header.svg" width="100%" alt="Selected builds"/>
+## Technical toolkit
 
-<br/>
+| Area | Technologies used in my projects |
+| :--- | :--- |
+| Frontend | React · Next.js · TypeScript · Tailwind CSS · Framer Motion |
+| Backend | Python · FastAPI · Node.js · Express · Socket.IO |
+| AI & data | Gemini · Pandas · NumPy · Scikit-learn · Google ML Kit |
+| Mobile | Kotlin · Jetpack Compose · React Native · Expo |
+| Data storage | SQLite · MongoDB · SQLAlchemy |
 
-<a href="https://github.com/vitesh9876/DataMorph-AI"><img src="https://raw.githubusercontent.com/vitesh9876/vitesh9876/main/assets/v2-datamorph.svg" width="49%" alt="DataMorph AI"/></a>
-<a href="https://github.com/vitesh9876/ai-crashtest"><img src="https://raw.githubusercontent.com/vitesh9876/vitesh9876/main/assets/v2-crashtest.svg" width="49%" alt="AI CrashTest"/></a>
+## Engineering interests
 
-<a href="https://github.com/vitesh9876/billing-app"><img src="https://raw.githubusercontent.com/vitesh9876/vitesh9876/main/assets/v2-smartshop.svg" width="49%" alt="SmartShop"/></a>
-<a href="https://github.com/vitesh9876/auravoice-ai"><img src="https://raw.githubusercontent.com/vitesh9876/vitesh9876/main/assets/v2-auravoice.svg" width="49%" alt="AuraVoice AI"/></a>
+- **Applied AI** — intelligent document workflows, model evaluation and multimodal interfaces.
+- **Product engineering** — responsive web applications, native mobile experiences and real-time systems.
+- **Business automation** — practical tools that reduce repetitive work and simplify operations.
 
-<a href="https://github.com/vitesh9876/Intelligent-Support-Queue-System"><img src="https://raw.githubusercontent.com/vitesh9876/vitesh9876/main/assets/v2-support.svg" width="49%" alt="Intelligent Support Queue"/></a>
-<a href="https://github.com/vitesh9876/Real-Time-Productivity-Management-System-Mini-SaaS-"><img src="https://raw.githubusercontent.com/vitesh9876/vitesh9876/main/assets/v2-productivity.svg" width="49%" alt="Productivity SaaS"/></a>
+---
 
-<br/><br/>
-
-<a href="https://github.com/vitesh9876?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_BUILDS-111827?style=for-the-badge&logo=github&logoColor=white" alt="Explore all builds"/></a>
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/vitesh9876/vitesh9876/main/assets/v2-footer.svg" width="100%" alt="Build break learn rebuild"/>
-
-</div>
+**Explore the code.** [Browse my public repositories →](https://github.com/vitesh9876?tab=repositories)
